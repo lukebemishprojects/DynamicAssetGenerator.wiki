@@ -1,6 +1,6 @@
 * [Home][home]
 * [JSON Texture Configuration][json]
-  * [Texture Source][texture]
+  * [File Source][texture]
   * [Overlay Source][overlay]
   * [Mask Source][mask]
   * [Crop Source][crop]
