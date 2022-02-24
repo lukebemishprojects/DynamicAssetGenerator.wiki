@@ -13,6 +13,4 @@ Format:
 }
 ```
 
-* `input` is a texture source to use as an input.
-
-The image will first be rotated clockwise by 90 degrees `rotate` times; then, if `flip` is true, it will be flipped horizontally.
+`input` is a texture source to use as an input. The image will first be rotated clockwise by 90 degrees `rotate` times; then, if `flip` is true, it will be flipped horizontally.
