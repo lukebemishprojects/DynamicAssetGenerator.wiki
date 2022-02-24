@@ -8,7 +8,7 @@
   * [Combined Paletted Image Source][combined]
   * [Foreground Transfer Source][transfer]
 
-[home]: https://github.com/dynamic_asset_generator/wiki/Home
+[home]: https://github.com/lukebemish/dynamic_asset_generator/wiki/Home
 [json]: https://github.com/lukebemish/dynamic_asset_generator/wiki/JSON-Texture-Configuration
 [texture]: https://github.com/lukebemish/dynamic_asset_generator/wiki/Texture-Source
 [overlay]: https://github.com/lukebemish/dynamic_asset_generator/wiki/Overlay-Source
