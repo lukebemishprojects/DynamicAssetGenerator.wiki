@@ -8,6 +8,7 @@ Format:
 {
     "source_type": "dynamic_asset_generator:overlay",
     "inputs": [
+        {   },
         {   }
     ]
 }
