@@ -1,6 +1,6 @@
 # JSON Texture Configuration
 
-*Dynamic Asset Generator* can be used to add or overwrite textures using JSON files. These files live in `assets/dynamic_assets_sources`, and can be placed under any namespace and within subfolders. Their general format is as follows:
+*Dynamic Asset Generator* can be used to add or overwrite textures using JSON files. These files live in `assets/<namespace>/dynamic_assets_sources`, and can be placed under any namespace and within subfolders. Their general format is as follows:
 
 ```json
 {
