@@ -1,4 +1,4 @@
-# File Source
+# Texture File Source
 
 Source Type ID: `dynamic_asset_generator:texture`
 
