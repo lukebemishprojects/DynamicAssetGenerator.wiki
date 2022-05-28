@@ -1,7 +1,7 @@
 * [Home][home]
 * [JSON Texture Configuration][json]
   * [Texture File Source][file]
-  * [Fallback Texture File Source][fallback]
+  * [Fallback File Source][fallback]
   * [Color Source][color]
   * [Overlay Source][overlay]
   * [Mask Source][mask]
@@ -13,7 +13,7 @@
 [home]: https://github.com/lukebemish/dynamic_asset_generator/wiki/Home
 [json]: https://github.com/lukebemish/dynamic_asset_generator/wiki/JSON-Texture-Configuration
 [file]: https://github.com/lukebemish/dynamic_asset_generator/wiki/Texture-File-Source
-[fallback]: https://github.com/lukebemish/dynamic_asset_generator/wiki/Fallback-Texture-File-Source
+[fallback]: https://github.com/lukebemish/dynamic_asset_generator/wiki/Fallback-File-Source
 [color]: https://github.com/lukebemish/dynamic_asset_generator/wiki/Color-Source
 [overlay]: https://github.com/lukebemish/dynamic_asset_generator/wiki/Overlay-Source
 [mask]: https://github.com/lukebemish/dynamic_asset_generator/wiki/Mask-Source
