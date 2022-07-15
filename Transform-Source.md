@@ -6,7 +6,7 @@ Format:
 
 ```json
 {
-    "source_type": "dynamic_asset_generator:transform",
+    "type": "dynamic_asset_generator:transform",
     "input": {   },
     "rotate": 0,
     "flip": false

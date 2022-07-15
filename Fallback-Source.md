@@ -6,7 +6,7 @@ Format:
 
 ```json
 {
-    "source_type": "dynamic_asset_generator:fallback",
+    "type": "dynamic_asset_generator:fallback",
     "original": {   },
     "fallback": {   }
 }

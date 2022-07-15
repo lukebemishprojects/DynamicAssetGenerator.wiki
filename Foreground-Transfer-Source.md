@@ -6,7 +6,7 @@ Format:
 
 ```json
 {
-    "source_type": "dynamic_asset_generator:foreground_transfer",
+    "type": "dynamic_asset_generator:foreground_transfer",
     "background": {   },
     "full": {   },
     "new_background": {   },

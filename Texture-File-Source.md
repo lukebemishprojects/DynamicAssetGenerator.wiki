@@ -6,7 +6,7 @@ Format:
 
 ```json
 {
-    "source_type": "dynamic_asset_generator:texture",
+    "type": "dynamic_asset_generator:texture",
     "path": "namespace:texture_path"
 }
 ```

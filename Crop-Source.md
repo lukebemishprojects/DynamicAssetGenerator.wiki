@@ -6,7 +6,7 @@ Format:
 
 ```json
 {
-    "source_type": "dynamic_asset_generator:crop",
+    "type": "dynamic_asset_generator:crop",
     "input": {   },
     "total_width": 16,
     "start_x": 0,

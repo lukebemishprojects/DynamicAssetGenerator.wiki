@@ -6,7 +6,7 @@ Format:
 
 ```json
 {
-    "source_type": "dynamic_asset_generator:combined_paletted_image",
+    "type": "dynamic_asset_generator:combined_paletted_image",
     "overlay": {   },
     "background": {   },
     "paletted": {   },

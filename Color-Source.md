@@ -6,7 +6,7 @@ Format:
 
 ```json
 {
-    "source_type": "dynamic_asset_generator:color",
+    "type": "dynamic_asset_generator:color",
     "color": [
         4289374975,
         4294945450

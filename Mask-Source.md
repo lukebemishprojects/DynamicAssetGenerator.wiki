@@ -6,7 +6,7 @@ Format:
 
 ```json
 {
-    "source_type": "dynamic_asset_generator:mask",
+    "type": "dynamic_asset_generator:mask",
     "mask": {   },
     "input": {   }
 }
